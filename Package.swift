@@ -1,4 +1,4 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.9
 import PackageDescription
 
 let package = Package(
@@ -14,30 +14,13 @@ let package = Package(
     targets: [
         .target(
             name: "InstanceHelperObjectiveC",
-            path: "Source/Main",
-            exclude: [
-                "Swift"
-            ],
-            sources: [
-                "ObjectiveC"
-            ]
+            path: "Source/Main/ObjectiveC",
+            publicHeadersPath: "include",
         ),
         .target(
             name: "InstanceHelper",
-            dependencies: [
-                "InstanceHelperObjectiveC"
-            ],
-            path: "Source/Main",
-            exclude: [
-                "ObjectiveC"
-            ],
-            sources: [
-                "Swift"
-            ],
-            publicHeadersPath: "include",
-            cSettings: [
-                CSetting.headerSearchPath("ObjectiveC")
-            ]
+            dependencies: ["InstanceHelperObjectiveC"],
+            path: "Source/Main/Swift",
         ),
     ]
 )
