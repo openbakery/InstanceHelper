@@ -3,7 +3,7 @@
 //
 
 import Foundation
-import InstanceHelperObjectiveC
+import InstanceHelper
 
 extension InstanceCreator {
 

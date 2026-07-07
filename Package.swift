@@ -7,19 +7,19 @@ let package = Package(
         .iOS(.v14)
     ],
     products: [
-        .library(name: "InstanceHelperObjectiveC", targets: ["InstanceHelperObjectiveC"]),
         .library(name: "InstanceHelper", targets: ["InstanceHelper"]),
+        .library(name: "InstanceHelperSwift", targets: ["InstanceHelperSwift"]),
     ],
     dependencies: [],
     targets: [
         .target(
-            name: "InstanceHelperObjectiveC",
+            name: "InstanceHelper",
             path: "Source/Main/ObjectiveC",
             publicHeadersPath: "include",
         ),
         .target(
-            name: "InstanceHelper",
-            dependencies: ["InstanceHelperObjectiveC"],
+            name: "InstanceHelperSwift",
+            dependencies: ["InstanceHelper"],
             path: "Source/Main/Swift",
         ),
     ]
