@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A73FEEB827EC7B6500B56ED8 /* InstanceHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = A73FEEB727EC7B6500B56ED8 /* InstanceHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A73FEEC127EC7BAB00B56ED8 /* OBInstanceHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = A73FEEBF27EC7BAB00B56ED8 /* OBInstanceHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A73FEEC227EC7BAB00B56ED8 /* OBInstanceHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = A73FEEC027EC7BAB00B56ED8 /* OBInstanceHelper.m */; };
 		A73FEEC427EC7BBF00B56ED8 /* InstanceCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73FEEC327EC7BBF00B56ED8 /* InstanceCreator.swift */; };
 		A73FEECD27EC7C4D00B56ED8 /* InstanceCreatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73FEECC27EC7C4D00B56ED8 /* InstanceCreatorTests.swift */; };
 		A73FEECE27EC7C4D00B56ED8 /* InstanceHelper.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A73FEEB427EC7B6500B56ED8 /* InstanceHelper.framework */; };
 		A73FEED527EC7D0B00B56ED8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73FEED427EC7D0B00B56ED8 /* SceneDelegate.swift */; };
+		A7E6EA9E3020E86300E35518 /* InstanceHelper.h in Headers */ = {isa = PBXBuildFile; fileRef = A7E6EA9C3020E86300E35518 /* InstanceHelper.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,13 +28,13 @@
 
 /* Begin PBXFileReference section */
 		A73FEEB427EC7B6500B56ED8 /* InstanceHelper.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = InstanceHelper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		A73FEEB727EC7B6500B56ED8 /* InstanceHelper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InstanceHelper.h; sourceTree = "<group>"; };
 		A73FEEBF27EC7BAB00B56ED8 /* OBInstanceHelper.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OBInstanceHelper.h; sourceTree = "<group>"; };
 		A73FEEC027EC7BAB00B56ED8 /* OBInstanceHelper.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OBInstanceHelper.m; sourceTree = "<group>"; };
 		A73FEEC327EC7BBF00B56ED8 /* InstanceCreator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InstanceCreator.swift; sourceTree = "<group>"; };
 		A73FEECA27EC7C4D00B56ED8 /* InstanceHelperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = InstanceHelperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A73FEECC27EC7C4D00B56ED8 /* InstanceCreatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstanceCreatorTests.swift; sourceTree = "<group>"; };
 		A73FEED427EC7D0B00B56ED8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A7E6EA9C3020E86300E35518 /* InstanceHelper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InstanceHelper.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -103,9 +103,9 @@
 		A73FEEF427EC8D2900B56ED8 /* ObjectiveC */ = {
 			isa = PBXGroup;
 			children = (
+				A7E6EA9D3020E86300E35518 /* include */,
 				A73FEEBF27EC7BAB00B56ED8 /* OBInstanceHelper.h */,
 				A73FEEC027EC7BAB00B56ED8 /* OBInstanceHelper.m */,
-				A73FEEB727EC7B6500B56ED8 /* InstanceHelper.h */,
 			);
 			path = ObjectiveC;
 			sourceTree = "<group>";
@@ -118,6 +118,14 @@
 			path = Swift;
 			sourceTree = "<group>";
 		};
+		A7E6EA9D3020E86300E35518 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				A7E6EA9C3020E86300E35518 /* InstanceHelper.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -126,7 +134,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				A73FEEC127EC7BAB00B56ED8 /* OBInstanceHelper.h in Headers */,
-				A73FEEB827EC7B6500B56ED8 /* InstanceHelper.h in Headers */,
+				A7E6EA9E3020E86300E35518 /* InstanceHelper.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
