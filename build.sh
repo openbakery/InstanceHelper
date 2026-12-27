@@ -4,7 +4,7 @@
 NAME=InstanceHelper
 PROJECT=$NAME.xcodeproj
 SCHEME=$NAME
-SIMULATOR_NAME="iPhone 16 Pro"
+SIMULATOR_NAME="iPhone 17"
 
 carthage bootstrap --platform iOS --use-xcframeworks --cache-builds
 

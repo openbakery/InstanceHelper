@@ -3,6 +3,7 @@
 //
 
 import Foundation
+import InstanceHelper
 
 extension InstanceCreator {
 
