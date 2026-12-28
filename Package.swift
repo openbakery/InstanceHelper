@@ -16,6 +16,10 @@ let package = Package(
             name: "InstanceHelper",
             path: "Source/Main/ObjectiveC",
             publicHeadersPath: "include",
+            cSettings: [
+                .headerSearchPath("./include")
+            ]
+
         ),
         .target(
             name: "InstanceHelperSwift",
