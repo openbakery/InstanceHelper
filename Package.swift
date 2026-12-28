@@ -17,7 +17,7 @@ let package = Package(
             path: "Source/Main/ObjectiveC",
             publicHeadersPath: "include",
             cSettings: [
-                .headerSearchPath("./include")
+                .headerSearchPath("./InstanceHelper")
             ]
 
         ),
