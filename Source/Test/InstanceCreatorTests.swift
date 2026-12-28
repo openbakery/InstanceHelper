@@ -6,8 +6,9 @@
 //
 
 import XCTest
+import InstanceHelper
 
-@testable import InstanceHelper
+@testable import InstanceHelperSwift
 
 class InstanceCreatorTests: XCTestCase {
 

@@ -17,7 +17,7 @@ let package = Package(
             path: "Source/Main/ObjectiveC",
             publicHeadersPath: "include",
             cSettings: [
-                .headerSearchPath("./InstanceHelper")
+                .headerSearchPath("./Helper")
             ]
 
         ),
@@ -26,5 +26,14 @@ let package = Package(
             dependencies: ["InstanceHelper"],
             path: "Source/Main/Swift",
         ),
+        .testTarget(
+            name: "InstanceHelperSwiftTests",
+            dependencies: ["InstanceHelper", "InstanceHelperSwift"],
+            path: "Source/Test/",
+            cSettings: [
+                .headerSearchPath("../Main/Helper")
+            ]
+        ),
+
     ]
 )

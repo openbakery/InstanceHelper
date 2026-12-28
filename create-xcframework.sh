@@ -10,9 +10,7 @@ fi
 
 VERSION=$1
 NAME=InstanceHelper
-PROJECT=$NAME.xcodeproj
 
-carthage bootstrap --platform iOS --use-xcframeworks --cache-builds
 
 build() {
 	local FRAMEWORK_NAME=$1
@@ -20,7 +18,6 @@ build() {
 	echo "Building $FRAMEWORK_NAME"
 
 	xcodebuild archive \
-    -project $PROJECT \
     -scheme $FRAMEWORK_NAME \
     -destination "generic/platform=iOS" \
     -archivePath "$ARCHIVE_DIRECTORY/$FRAMEWORK_NAME-iOS" \
@@ -28,7 +25,6 @@ build() {
     BUILD_LIBRARY_FOR_DISTRIBUTION=YES | xcbeautify --disable-colored-output
 
 	xcodebuild archive \
-    -project $PROJECT \
     -scheme $FRAMEWORK_NAME \
     -destination "generic/platform=iOS Simulator" \
     -archivePath "$ARCHIVE_DIRECTORY/$FRAMEWORK_NAME-iOS_Simulator" \
@@ -36,7 +32,6 @@ build() {
     BUILD_LIBRARY_FOR_DISTRIBUTION=YES | xcbeautify --disable-colored-output
 
 	xcodebuild archive \
-    -project $PROJECT \
     -scheme $FRAMEWORK_NAME \
     -destination "generic/platform=macOS" \
     -archivePath "$ARCHIVE_DIRECTORY/$FRAMEWORK_NAME-macOS" \

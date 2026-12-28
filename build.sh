@@ -1,12 +1,9 @@
 #!/bin/sh
 
 
-NAME=InstanceHelper
-PROJECT=$NAME.xcodeproj
+NAME=InstanceHelperSwift
 SCHEME=$NAME
 SIMULATOR_NAME="iPhone 17"
-
-carthage bootstrap --platform iOS --use-xcframeworks --cache-builds
 
 build() {
 
